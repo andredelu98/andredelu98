@@ -1,6 +1,6 @@
 # Hi there, I'm Andrea! 👋
 
-I am an **HCI Researcher** currently working within the [**e-lite research group**](https://e-lite.polito.it/) at DAUIN (Department of Control and Computer Engineering) at Politecnico di Torino, Italy. I hold a Master’s degree in **Cinema and Media Engineering**, a background that allows me to combine UX design and front-end development with a unique perspective on media interaction.
+I am a **PhD student** in Computer and Control Engineering at Politecnico di Torino, where I do HCI research in the [**e-lite research group**](https://elite.polito.it/) at DAUIN. I hold a Master’s degree in **Cinema and Media Engineering**, a background that allows me to combine UX design and front-end development with a unique perspective on media interaction.
 
 My goal is to study user interaction to promote more conscious, ethical, and user-centered digital environments.
 
@@ -58,4 +58,5 @@ A fighting game and visual novel about facing off against the Grim Reaper.
 ## 📫 Let's Connect
 
 - [**LinkedIn**](https://www.linkedin.com/in/andredelu/)
-- **Email:** [andrea_deluca@polito.it]
+- [**Google Scholar**](https://scholar.google.com/citations?user=NvWkOmYAAAAJ&hl=it)
+- **Email:** [andrea_deluca@polito.it](mailto:andrea_deluca@polito.it)
